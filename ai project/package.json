@@ -1,0 +1,12 @@
+{
+  "name": "ai-college-project-mentor",
+  "version": "1.0.0",
+  "description": "An ultra-premium, high-fidelity AI-powered college engineering project mentor web application.",
+  "scripts": {
+    "dev": "npx -y http-server . -p 3000"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
